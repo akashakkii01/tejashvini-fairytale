@@ -4,6 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://tejashvini-fairytale.rajs85137.workers.dev"),
   title: "A Little Fairytale for Tejaswinni",
+  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg", apple: "/favicon.svg" },
   description: "A little world made just to make your day feel magical.",
   applicationName: "A Little Fairytale",
   openGraph: {
